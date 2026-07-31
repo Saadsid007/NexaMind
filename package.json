@@ -1,0 +1,38 @@
+{
+  "name": "user-data-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "seed:admin": "node scripts/seed-admin.js"
+  },
+  "dependencies": {
+    "next": "15.5.7",
+  "react": "19.1.2",
+  "react-dom": "19.1.2",
+    "@supabase/supabase-js": "^2.75.0",
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.7.0",
+    "formidable": "^3.5.4",
+    "googleapis": "^160.0.0",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.18.2",
+    "multer": "^2.0.2",
+    "next-auth": "^4.24.11",
+    "next-connect": "^1.0.0",
+    "nodemailer": "^6.10.1",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.5.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.3",
+    "tailwindcss": "^4"
+  }
+}
